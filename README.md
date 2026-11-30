@@ -4,8 +4,9 @@
 
 ### Java
 
-You need to have Java 21:
-- [JDK 21](https://openjdk.java.net/projects/jdk/21/)
+You need to have Java 27:
+
+- [JDK 27](https://openjdk.org/projects/jdk/27/)
 
 ### Node.js and NPM
 
@@ -23,7 +24,6 @@ npm install
 
 ## Local environment
 
-
 <!-- jhipster-needle-localEnvironment -->
 
 ## Start up
@@ -31,7 +31,6 @@ npm install
 ```bash
 ./mvnw
 ```
-
 
 <!-- jhipster-needle-startupCommand -->
 
